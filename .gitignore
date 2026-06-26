@@ -1,0 +1,18 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Local / private brand data — keep your real client info out of the public repo
+# Uncomment if you fill the _brand files with sensitive data and don't want to publish it:
+# .claude/skills/_brand/
+
+# Logs & temp
+*.log
+tmp/
+scratch/
